@@ -1,0 +1,31 @@
+# Sends example alerts (marked TEST) so you can see what real ones look like.
+# Actions tab -> test-alert -> Run workflow.
+name: test-alert
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send sample alerts
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          python3 -c "
+          import json, time, watcher
+          n = watcher.Notifier(json.load(open('config.json')))
+          n.send('TEST - BitGo added hoodeth:cashcat',
+                 'Example only, not real. New token entry hoodeth:cashcat appeared in PR #1234 feat(statics): add Robinhood Chain tokens.',
+                 priority='urgent', tags=['rotating_light'], click='https://github.com/BitGo/BitGoJS/pulls')
+          time.sleep(3)
+          n.send('TEST - [robinhood] Wintermute trader: getAllApprovedTokens added CASHCAT/WETH pool',
+                 'Example only, not real. A watched Wintermute contract just whitelisted a new pool.',
+                 priority='urgent', tags=['rotating_light'])
+          time.sleep(3)
+          n.send('TEST - [robinhood] Wintermute RH #1 received CASHCAT (first time)',
+                 'Example only, not real. Watched wallets touched this token for the first time.',
+                 priority='high', tags=['new'])
+          "
