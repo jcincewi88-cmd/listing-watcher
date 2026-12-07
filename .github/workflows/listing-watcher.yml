@@ -1,0 +1,50 @@
+# Runs the watcher in ~5h50m stretches. Trigger it hourly (schedule below and/or
+# cron-job.org calling workflow_dispatch); the concurrency group makes the next run
+# wait for the current one, so there's always one running.
+#
+# Free only on PUBLIC repos (a private repo would use ~44,000 minutes/month).
+# GitHub's terms also discourage using Actions as an always-on server, so treat
+# this as a fallback; a small always-on server is the better home (see README).
+
+name: listing-watcher
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 * * * *"
+
+concurrency:
+  group: listing-watcher
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run watcher
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ALCHEMY_KEY: ${{ secrets.ALCHEMY_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MAX_RUNTIME_SECONDS: "20700"
+        run: python3 watcher.py
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "listing-watcher"
+          git config user.email "listing-watcher@users.noreply.github.com"
+          git add state.json || true
+          git commit -m "update watcher state [skip ci]" || exit 0
+          git pull --rebase -X ours || true
+          git push
