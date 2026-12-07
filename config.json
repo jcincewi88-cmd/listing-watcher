@@ -1,0 +1,67 @@
+{
+  "_readme": "See README.md. Addresses are lowercase or checksummed 0x... strings. Leave a list empty to skip that check.",
+
+  "ntfy": {
+    "server": "https://ntfy.sh",
+    "topic": ""
+  },
+
+  "heartbeat_hours": 24,
+
+  "github": {
+    "enabled": true,
+    "repos": ["BitGo/BitGoJS"],
+    "token_patterns": ["\\bt?hoodeth:[A-Za-z0-9_.\\-]+"],
+    "pr_title_keywords": ["robinhood", "hood"],
+    "poll_seconds": 15
+  },
+
+  "chains": {
+    "robinhood": {
+      "enabled": true,
+      "rpc_urls": [
+        "https://robinhood-mainnet.g.alchemy.com/v2/${ALCHEMY_KEY}",
+        "https://rpc.mainnet.chain.robinhood.com"
+      ],
+      "explorer": "https://robinhoodchain.blockscout.com",
+      "poll_seconds": 3,
+      "view_poll_seconds": 5,
+      "max_block_range": 1000,
+
+      "watch_wallets": [
+        {"label": "Wintermute RH #1", "address": "0x_PASTE_ADDRESS_HERE"}
+      ],
+
+      "watch_contracts": [
+        {"label": "Wintermute trading contract #1", "address": "0x_PASTE_ADDRESS_HERE"}
+      ],
+      "view_functions": ["getAllApprovedTokens()"],
+      "auto_watch_deployed_contracts": true,
+
+      "ignore_tokens": [],
+
+      "transfer_rules": []
+    },
+
+    "ethereum": {
+      "enabled": false,
+      "rpc_urls": [
+        "https://eth-mainnet.g.alchemy.com/v2/${ALCHEMY_KEY}"
+      ],
+      "explorer": "https://etherscan.io",
+      "poll_seconds": 12,
+      "view_poll_seconds": 30,
+      "max_block_range": 50,
+      "watch_wallets": [],
+      "watch_contracts": [],
+      "transfer_rules": [
+        {
+          "name": "Market maker -> Robinhood",
+          "priority": "urgent",
+          "from": [{"label": "Wintermute", "address": "0x_PASTE_ADDRESS_HERE"}],
+          "to":   [{"label": "Robinhood hot wallet", "address": "0x_PASTE_ADDRESS_HERE"}]
+        }
+      ]
+    }
+  }
+}
