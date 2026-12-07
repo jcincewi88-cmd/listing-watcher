@@ -1,0 +1,22 @@
+# systemd unit for running the watcher 24/7 on a Linux server.
+# Copy to /etc/systemd/system/, edit User/paths/keys, then:
+#   sudo systemctl daemon-reload && sudo systemctl enable --now listing-watcher
+#   journalctl -u listing-watcher -f     (live log)
+
+[Unit]
+Description=Listing-signal watcher
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/listing-watcher
+Environment=NTFY_TOPIC=your-ntfy-topic
+Environment=ALCHEMY_KEY=your-alchemy-key
+Environment=GITHUB_TOKEN=your-github-token
+ExecStart=/usr/bin/python3 watcher.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
