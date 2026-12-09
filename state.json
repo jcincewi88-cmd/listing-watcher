@@ -1,56 +1,70 @@
 {
  "chain:robinhood": {
-  "last_block": 133056440,
+  "last_block": 133818611,
   "symbols": {},
   "tokens_seen": {}
  },
  "github": {
   "etags": {
-   "BitGo/BitGoJS:commits": "\"05b1a4d8c9bf43400e4431747d70a809af3e82b54331aee89e30deb08c5c5c96\"",
-   "BitGo/BitGoJS:pulls": "\"ea64e92ae1d6d73b89ed95f344ef583b344548c75916a0a2a09d276ba3bc50b3\""
+   "BitGo/BitGoJS:commits": "\"c2e427decd1b89a09b0c09b66cb3d3644704e2525d7eeb5b4ec2cd08ce4153d1\"",
+   "BitGo/BitGoJS:pulls": "\"f97030f5de74ded5c3429e991208f6439c82ccb6c4d67ef72a63294fcf2b9c8b\""
   },
   "initialized": true,
   "pr_updated": {
-   "BitGo/BitGoJS#10048": "2026-12-08T09:26:16Z",
+   "BitGo/BitGoJS#10004": "2026-12-09T03:35:56Z",
+   "BitGo/BitGoJS#10048": "2026-12-09T01:35:30Z",
    "BitGo/BitGoJS#10108": "2026-12-07T20:07:04Z",
    "BitGo/BitGoJS#10219": "2026-12-04T11:01:28Z",
    "BitGo/BitGoJS#10257": "2026-12-07T16:33:32Z",
-   "BitGo/BitGoJS#10258": "2026-12-07T10:36:47Z",
+   "BitGo/BitGoJS#10258": "2026-12-08T16:43:23Z",
    "BitGo/BitGoJS#10261": "2026-12-04T15:41:05Z",
    "BitGo/BitGoJS#10263": "2026-12-04T15:40:50Z",
+   "BitGo/BitGoJS#10264": "2026-12-08T16:43:31Z",
    "BitGo/BitGoJS#10267": "2026-12-04T15:41:35Z",
    "BitGo/BitGoJS#10268": "2026-12-04T15:41:44Z",
    "BitGo/BitGoJS#10269": "2026-12-04T15:43:24Z",
    "BitGo/BitGoJS#10272": "2026-12-04T15:40:13Z",
+   "BitGo/BitGoJS#10273": "2026-12-08T16:43:46Z",
    "BitGo/BitGoJS#10275": "2026-12-08T08:13:38Z",
-   "BitGo/BitGoJS#10303": "2026-12-07T06:31:40Z",
-   "BitGo/BitGoJS#10304": "2026-12-07T05:42:43Z",
+   "BitGo/BitGoJS#10291": "2026-12-09T07:43:18Z",
+   "BitGo/BitGoJS#10303": "2026-12-09T09:55:55Z",
+   "BitGo/BitGoJS#10304": "2026-12-09T05:18:22Z",
    "BitGo/BitGoJS#10306": "2026-12-08T08:07:09Z",
+   "BitGo/BitGoJS#10307": "2026-12-09T08:34:02Z",
    "BitGo/BitGoJS#10308": "2026-12-04T08:12:40Z",
    "BitGo/BitGoJS#10309": "2026-12-04T05:20:56Z",
    "BitGo/BitGoJS#10311": "2026-12-04T07:24:02Z",
-   "BitGo/BitGoJS#10312": "2026-12-04T10:01:49Z",
+   "BitGo/BitGoJS#10312": "2026-12-09T05:24:13Z",
    "BitGo/BitGoJS#10313": "2026-12-04T13:52:34Z",
    "BitGo/BitGoJS#10314": "2026-12-07T09:12:21Z",
    "BitGo/BitGoJS#10315": "2026-12-04T22:40:30Z",
    "BitGo/BitGoJS#10316": "2026-12-04T20:40:00Z",
-   "BitGo/BitGoJS#10317": "2026-12-07T15:32:25Z",
-   "BitGo/BitGoJS#10318": "2026-12-07T21:10:35Z",
+   "BitGo/BitGoJS#10317": "2026-12-08T19:49:42Z",
+   "BitGo/BitGoJS#10318": "2026-12-08T19:51:17Z",
    "BitGo/BitGoJS#10319": "2026-12-04T17:37:47Z",
    "BitGo/BitGoJS#10320": "2026-12-04T21:49:19Z",
    "BitGo/BitGoJS#10321": "2026-12-04T22:44:05Z",
-   "BitGo/BitGoJS#10322": "2026-12-08T00:16:18Z",
+   "BitGo/BitGoJS#10322": "2026-12-09T09:14:55Z",
    "BitGo/BitGoJS#10323": "2026-12-08T09:21:37Z",
    "BitGo/BitGoJS#10324": "2026-12-08T08:54:23Z",
    "BitGo/BitGoJS#10325": "2026-12-07T09:57:28Z",
    "BitGo/BitGoJS#10326": "2026-12-07T09:03:10Z",
    "BitGo/BitGoJS#10327": "2026-12-08T06:43:19Z",
    "BitGo/BitGoJS#10328": "2026-12-07T11:13:31Z",
-   "BitGo/BitGoJS#10329": "2026-12-07T22:29:47Z",
+   "BitGo/BitGoJS#10329": "2026-12-08T20:24:44Z",
    "BitGo/BitGoJS#10330": "2026-12-08T01:33:27Z",
-   "BitGo/BitGoJS#10331": "2026-12-08T08:59:08Z",
-   "BitGo/BitGoJS#10332": "2026-12-08T11:26:55Z",
+   "BitGo/BitGoJS#10331": "2026-12-09T06:59:08Z",
+   "BitGo/BitGoJS#10332": "2026-12-08T12:26:15Z",
    "BitGo/BitGoJS#10333": "2026-12-08T10:31:04Z",
+   "BitGo/BitGoJS#10334": "2026-12-08T20:57:33Z",
+   "BitGo/BitGoJS#10335": "2026-12-08T23:32:28Z",
+   "BitGo/BitGoJS#10336": "2026-12-09T08:35:10Z",
+   "BitGo/BitGoJS#10337": "2026-12-09T07:45:20Z",
+   "BitGo/BitGoJS#10338": "2026-12-09T09:18:05Z",
+   "BitGo/BitGoJS#10339": "2026-12-09T09:22:32Z",
+   "BitGo/BitGoJS#10340": "2026-12-09T10:16:55Z",
+   "BitGo/BitGoJS#10341": "2026-12-09T10:07:35Z",
+   "BitGo/BitGoJS#10342": "2026-12-09T09:56:45Z",
    "BitGo/BitGoJS#9940": "2026-12-07T01:36:10Z",
    "BitGo/BitGoJS#9943": "2026-12-08T08:13:46Z",
    "BitGo/BitGoJS#9997": "2026-12-08T01:35:38Z"
@@ -96,8 +110,175 @@
    "587a75abb7b15d2147e247daa74d90e7e0b3a9ed",
    "860681e1d7d4f5777fc85ff26a7959bed0dc0777",
    "650eac02e97e4c28df6ba639b0fa55d4d8790579",
-   "fa49b249ed12b604d0f0b2557f323ef576166dce"
+   "fa49b249ed12b604d0f0b2557f323ef576166dce",
+   "f12b0b70f8c64a1ff7a5a228536146055ad09dd1",
+   "c46c7541ccabcb09ef41ecea84a3e687ae3ea0eb",
+   "86b7885773dab6f94ee803ea76414c6710f0c296",
+   "0344a4f2bf0a4c5bbb01a2375ad2288488ec545a",
+   "156f1e563ffc7078c7daaebfa5aa0484b7061d21",
+   "b8902c0a076b1cb4727fb94c8f4f18021a7a6038",
+   "a6f58606da4ed2d663c8a668c661518266280aaa",
+   "9c25859037fc0e00e4dd77661715c10da6ebeb8f",
+   "94365f11c7ab0d3e65ca3a5fc94826ff237f520f",
+   "78b026c010b6106b99e0cc7242eb995a7fcf73c0",
+   "cbb1909a965cefead20a079d7ec6b3e98234c2c5",
+   "3973af47a101e98fc98be237182cef4a91a4ee60",
+   "c88a1b2fbc0f2cbba66b22cac5d809142c71e35e",
+   "b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
+   "22d25de0fbb08cfc07e9aa8f59294d16501b1516",
+   "be57ea1730ea105f28c51efab19c48058c9c401b"
   ],
-  "seen_tokens": {}
+  "seen_tokens": {
+   "hoodeth:abbv": {
+    "first_seen": 1796797534,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:axp": {
+    "first_seen": 1796797535,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:bac": {
+    "first_seen": 1796797535,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:bidu": {
+    "first_seen": 1796797535,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:bkng": {
+    "first_seen": 1796797535,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:brkb": {
+    "first_seen": 1796805971,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:cat": {
+    "first_seen": 1796797535,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:cvs": {
+    "first_seen": 1796797536,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:dal": {
+    "first_seen": 1796797536,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:grab": {
+    "first_seen": 1796797536,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:hd": {
+    "first_seen": 1796797536,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:hdb": {
+    "first_seen": 1796797537,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:hoow": {
+    "first_seen": 1796797537,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:jd": {
+    "first_seen": 1796797537,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:low": {
+    "first_seen": 1796797537,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:mrk": {
+    "first_seen": 1796797537,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:nke": {
+    "first_seen": 1796797538,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:nvo": {
+    "first_seen": 1796797538,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:pdd": {
+    "first_seen": 1796797538,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:pnut": {
+    "first_seen": 1796797538,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:rcl": {
+    "first_seen": 1796797539,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:rkt": {
+    "first_seen": 1796797539,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:se": {
+    "first_seen": 1796797539,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:sony": {
+    "first_seen": 1796797539,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:t": {
+    "first_seen": 1796797539,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:tjx": {
+    "first_seen": 1796797540,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:vsxy": {
+    "first_seen": 1796797540,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:vz": {
+    "first_seen": 1796797540,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:w": {
+    "first_seen": 1796797540,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   },
+   "hoodeth:wmt": {
+    "first_seen": 1796797541,
+    "url": "https://github.com/BitGo/BitGoJS/pull/10303",
+    "where": "PR #10303 \"feat: PR from asset-metadata-service for token onboardings\""
+   }
+  }
  }
 }
