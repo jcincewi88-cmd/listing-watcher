@@ -1,13 +1,13 @@
 {
  "chain:robinhood": {
-  "last_block": 142799613,
+  "last_block": 143149665,
   "symbols": {},
   "tokens_seen": {}
  },
  "github": {
   "etags": {
-   "BitGo/BitGoJS:commits": "\"7adef4965c0b350d255f3ca5f07ec042b0ebe9582ffbe9210f99d540b50ebcda\"",
-   "BitGo/BitGoJS:pulls": "\"40030fbccfc983e590a99a7aac7a07d4fbfde86567b701a54544fc4ec3983f27\""
+   "BitGo/BitGoJS:commits": "\"b8a7077414c9baff8225832e12437e3e6d0117c4d0b6104429e78e3bbebd74b1\"",
+   "BitGo/BitGoJS:pulls": "\"36269b1304a0ef28a006df45d9fcdb34d2cbd467815e14832556186df08d0586\""
   },
   "initialized": true,
   "pr_updated": {
@@ -66,7 +66,7 @@
    "BitGo/BitGoJS#10336": "2026-12-09T08:35:10Z",
    "BitGo/BitGoJS#10337": "2026-12-10T06:31:30Z",
    "BitGo/BitGoJS#10338": "2026-12-09T11:33:43Z",
-   "BitGo/BitGoJS#10339": "2026-12-18T13:59:45Z",
+   "BitGo/BitGoJS#10339": "2026-12-21T06:44:38Z",
    "BitGo/BitGoJS#10340": "2026-12-09T10:16:55Z",
    "BitGo/BitGoJS#10341": "2026-12-09T10:07:35Z",
    "BitGo/BitGoJS#10342": "2026-12-09T09:56:45Z",
@@ -105,7 +105,7 @@
    "BitGo/BitGoJS#10375": "2026-12-16T07:57:03Z",
    "BitGo/BitGoJS#10376": "2026-12-16T10:59:26Z",
    "BitGo/BitGoJS#10377": "2026-12-18T05:53:39Z",
-   "BitGo/BitGoJS#10378": "2026-12-18T12:33:33Z",
+   "BitGo/BitGoJS#10378": "2026-12-21T03:53:42Z",
    "BitGo/BitGoJS#10379": "2026-12-16T06:19:14Z",
    "BitGo/BitGoJS#10380": "2026-12-15T12:18:24Z",
    "BitGo/BitGoJS#10381": "2026-12-17T09:32:01Z",
@@ -309,7 +309,11 @@
    "172af012f6d6e49ef6f4271aa7643a07917a8419",
    "7c6d4b8e03e0cd6d264e966167b3b8a8563a2a5b",
    "d8bc62c2a1b159e38d32446a4b8a51fce6a8977c",
-   "c28a7bc3889d0707fdeeea6542e7f662d4341d6c"
+   "c28a7bc3889d0707fdeeea6542e7f662d4341d6c",
+   "4880e0ba96b738497df45a4de980d1e1589c1cb5",
+   "7f5af8d3f1b65d0c883a4a8d1641c073a2332e80",
+   "17b803ff11d840a391ef524626fb2fffc5c60365",
+   "e43c51d94524f696075c9191a26056387e0e638e"
   ],
   "seen_tokens": {
    "hoodeth:abbv": {
