@@ -1,13 +1,13 @@
 {
  "chain:robinhood": {
-  "last_block": 146994718,
+  "last_block": 147314835,
   "symbols": {},
   "tokens_seen": {}
  },
  "github": {
   "etags": {
-   "BitGo/BitGoJS:commits": "\"621532dd2073040ce152bbbf768c9819d199561c2aa8f12f8af7a4c2a51e2461\"",
-   "BitGo/BitGoJS:pulls": "\"9f982ddf67947d79ae188b87407e61c3cdce50c2301b0ef6a5208d9b3f2b64ad\""
+   "BitGo/BitGoJS:commits": "\"95748b35a065283015098761be8efc922fa0701ccd87474625de6ef3e367dd80\"",
+   "BitGo/BitGoJS:pulls": "\"654515a23cba7a975d46f0fae5261b1d86c6a68d0dbcf4b651f313b97425cd77\""
   },
   "initialized": true,
   "pr_updated": {
